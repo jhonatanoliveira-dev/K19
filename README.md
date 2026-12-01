@@ -12,7 +12,7 @@ Loja virtual demonstrativa de camisas de futebol, pronta para GitHub Pages.
 No final de `index.html`, procure `const WHATSAPP_NUMBER="55XXXXXXXXXXX";` e substitua pelo telefone da loja com DDI + DDD + número, somente dígitos. Exemplo fictício: `5511999999999`.
 
 ## Produtos e imagens
-Os oito produtos e preços iniciais são demonstrativos. Edite o array `products` no script. Para fotos reais, envie os arquivos para a pasta `assets/` e informe o caminho no campo `image`, por exemplo `image:"assets/camisa-brasil.jpg"`. Enquanto estiver vazio, o site exibe uma ilustração de camisa.
+Os oito produtos e preços iniciais são demonstrativos. Edite o array `products` no script. Foto provisória: todos os produtos usam `assets/camisa-exemplo.jpg`. Envie a foto de referência para essa pasta com exatamente esse nome. Depois, quando tiver fotos individuais, troque o campo `image` de cada produto no array `products`, por exemplo `image:"assets/camisa-brasil.jpg"`.
 
 ## Recursos
 - Layout responsivo para celular e desktop.
