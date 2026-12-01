@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a8"/><stop offset=".28" stop-color="#e9a91d"/><stop offset=".55" stop-color="#fff07a"/><stop offset=".78" stop-color="#a85b09"/><stop offset="1" stop-color="#ffd65b"/></linearGradient><linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff5139"/><stop offset="1" stop-color="#640d16"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="300" cy="310" r="238" fill="none" stroke="url(#red)" stroke-width="13"/><circle cx="300" cy="310" r="224" fill="none" stroke="url(#gold)" stroke-width="8"/>
+<path d="M300 44l23 48 39 18-27 30 5 43-40-19-40 19 5-43-27-30 39-18z" fill="url(#gold)" stroke="#8b4c0b" stroke-width="5"/>
+<path d="M83 215L190 215 174 340 277 215 390 215 280 315 393 415 279 415 190 340 174 415 73 415z" fill="url(#gold)" stroke="#77151b" stroke-width="10" stroke-linejoin="round" filter="url(#glow)"/>
+<text x="345" y="405" font-family="Arial,sans-serif" font-size="190" font-weight="900" font-style="italic" text-anchor="middle" fill="url(#gold)" stroke="#78151b" stroke-width="7" paint-order="stroke">19</text>
+<path d="M105 435Q300 390 495 435L468 476Q300 444 132 476z" fill="url(#red)" stroke="url(#gold)" stroke-width="6"/>
+<text x="300" y="477" text-anchor="middle" font-family="Arial,sans-serif" font-size="74" font-weight="900" font-style="italic" letter-spacing="1" fill="url(#gold)" stroke="#6d1714" stroke-width="2" paint-order="stroke">SPORTS</text>
+<circle cx="300" cy="525" r="48" fill="url(#gold)" stroke="#713d08" stroke-width="7"/><path d="M300 494l19 13-7 22h-24l-7-22zM300 494l-19-13m38 26 23-3m-30 25 9 22m-24-22-21 15m-8-37 23 3" fill="none" stroke="#251b0d" stroke-width="6" stroke-linejoin="round"/>
+</svg>
