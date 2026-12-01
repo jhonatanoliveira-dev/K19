@@ -25,17 +25,19 @@
 <script>
 // CONFIGURE AQUI: DDI + DDD + número, somente dígitos. Ex.: 5511999999999
 const WHATSAPP_NUMBER="55XXXXXXXXXXX";
+// Foto provisória compartilhada por todos os modelos (substitua quando tiver fotos individuais).
+const SAMPLE_PRODUCT_IMAGE="assets/camisa-exemplo.jpg";
 // Produtos e preços abaixo são exemplos. Edite antes de divulgar a loja.
-// Para fotos reais, envie a imagem para assets/ e informe image:"assets/arquivo.jpg".
+ // Para trocar a foto de um produto, informe o caminho da imagem no campo image.
 const products=[
-{id:1,name:"Brasil Seleção · Amarela",category:"Seleções",price:149.90,color:"#d9ad16",accent:"#16834b",tag:"Destaque",image:""},
-{id:2,name:"Argentina · Home",category:"Seleções",price:149.90,color:"#f2f0e8",accent:"#72b9d8",tag:"Seleções",image:""},
-{id:3,name:"Real Madrid · Home",category:"Clubes Europeus",price:159.90,color:"#f0eee8",accent:"#d7b45b",tag:"Popular",image:""},
-{id:4,name:"Barcelona · Edição Torcedor",category:"Clubes Europeus",price:159.90,color:"#76213c",accent:"#172c63",tag:"Destaque",image:""},
-{id:5,name:"Flamengo · Rubro-Negro",category:"Clubes Brasileiros",price:139.90,color:"#181818",accent:"#c8202e",tag:"Brasileirão",image:""},
-{id:6,name:"Corinthians · Alvinegra",category:"Clubes Brasileiros",price:139.90,color:"#eeeae1",accent:"#202020",tag:"Torcida",image:""},
-{id:7,name:"Brasil 1994 · Retrô",category:"Retrô / Especial",price:179.90,color:"#e8c62b",accent:"#16854b",tag:"Retrô",image:""},
-{id:8,name:"Inter de Milão · Clássica",category:"Clubes Europeus",price:159.90,color:"#142b56",accent:"#111",tag:"Especial",image:""}];
+{id:1,name:"Brasil Seleção · Amarela",category:"Seleções",price:149.90,color:"#d9ad16",accent:"#16834b",tag:"Destaque",image:SAMPLE_PRODUCT_IMAGE},
+{id:2,name:"Argentina · Home",category:"Seleções",price:149.90,color:"#f2f0e8",accent:"#72b9d8",tag:"Seleções",image:SAMPLE_PRODUCT_IMAGE},
+{id:3,name:"Real Madrid · Home",category:"Clubes Europeus",price:159.90,color:"#f0eee8",accent:"#d7b45b",tag:"Popular",image:SAMPLE_PRODUCT_IMAGE},
+{id:4,name:"Barcelona · Edição Torcedor",category:"Clubes Europeus",price:159.90,color:"#76213c",accent:"#172c63",tag:"Destaque",image:SAMPLE_PRODUCT_IMAGE},
+{id:5,name:"Flamengo · Rubro-Negro",category:"Clubes Brasileiros",price:139.90,color:"#181818",accent:"#c8202e",tag:"Brasileirão",image:SAMPLE_PRODUCT_IMAGE},
+{id:6,name:"Corinthians · Alvinegra",category:"Clubes Brasileiros",price:139.90,color:"#eeeae1",accent:"#202020",tag:"Torcida",image:SAMPLE_PRODUCT_IMAGE},
+{id:7,name:"Brasil 1994 · Retrô",category:"Retrô / Especial",price:179.90,color:"#e8c62b",accent:"#16854b",tag:"Retrô",image:SAMPLE_PRODUCT_IMAGE},
+{id:8,name:"Inter de Milão · Clássica",category:"Clubes Europeus",price:159.90,color:"#142b56",accent:"#111",tag:"Especial",image:SAMPLE_PRODUCT_IMAGE}];
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});let filter="Todas",term="",cart=[];
 const $=id=>document.getElementById(id);
 function shirt(p){return `<svg class="shirt" viewBox="0 0 160 190" aria-label="Ilustração de camisa"><defs><linearGradient id="g${p.id}" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${p.color}"/><stop offset="1" stop-color="#090909"/></linearGradient></defs><path d="M48 12 64 5Q80 19 96 5l16 7 39 31-19 33-19-13 3 118H44l3-118-19 13L9 43Z" fill="url(#g${p.id})" stroke="${p.accent}" stroke-width="3"/><path d="M64 7Q80 31 96 7M80 32v146" fill="none" stroke="${p.accent}" stroke-width="4"/><circle cx="80" cy="85" r="12" fill="${p.accent}"/><text x="80" y="89" text-anchor="middle" font-size="8" fill="white">K19</text></svg>`}
