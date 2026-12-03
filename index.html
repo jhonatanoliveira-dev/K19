@@ -54,15 +54,15 @@ document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{
 $("search").addEventListener("input",e=>{term=e.target.value.trim().toLowerCase();render()});
 $("openCart").onclick=openCart;$("close").onclick=closeCart;$("overlay").onclick=closeCart;$("menu").onclick=()=>$("nav").classList.toggle("show");document.querySelectorAll("#nav a").forEach(a=>a.onclick=()=>$("nav").classList.remove("show"));
 function sendWhatsAppOrder(){
-  if(!/^55\\d{10,13}$/.test(WHATSAPP_NUMBER)){toast("Configure WHATSAPP_NUMBER no código antes de receber pedidos.");return}
+  if(!/^55\d{10,13}$/.test(WHATSAPP_NUMBER)){toast("Configure WHATSAPP_NUMBER no código antes de receber pedidos.");return}
   let name=$("customer").value.trim(),note=$("note").value.trim();
   let msg;
   if(cart.length){
     let total=cart.reduce((a,i)=>a+i.price*i.qty,0);
-    let lines=cart.map(i=>`• ${i.name}\\n  Tamanho: ${i.size} | Quantidade: ${i.qty} | Subtotal: ${money(i.price*i.qty)}`).join("\\n\\n");
-    msg=`Olá, K19 SPORTS! Quero fazer este pedido:\\n\\n${lines}\\n\\n*TOTAL: ${money(total)}*${name?"\\n\\nNome: "+name:""}${note?"\\nObservações: "+note:""}\\n\\nPodem confirmar disponibilidade, entrega e formas de pagamento?`;
+    let lines=cart.map(i=>`• ${i.name}\n  Tamanho: ${i.size} | Quantidade: ${i.qty} | Subtotal: ${money(i.price*i.qty)}`).join("\n\n");
+    msg=`Olá, K19 SPORTS! Quero fazer este pedido:\n\n${lines}\n\n*TOTAL: ${money(total)}*${name?"\n\nNome: "+name:""}${note?"\nObservações: "+note:""}\n\nPodem confirmar disponibilidade, entrega e formas de pagamento?`;
   }else{
-    msg=`Olá, K19 SPORTS! Gostaria de mais informações sobre os produtos.${name?"\\nMeu nome: "+name:""}${note?"\\nMensagem: "+note:""}`;
+    msg=`Olá, K19 SPORTS! Gostaria de mais informações sobre os produtos.${name?"\nMeu nome: "+name:""}${note?"\nMensagem: "+note:""}`;
   }
   window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank","noopener,noreferrer");
 }
